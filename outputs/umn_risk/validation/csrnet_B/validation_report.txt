@@ -1,0 +1,21 @@
+UMN Optical Flow Validation Report
+==================================================
+Expected frames: 7739
+Labels rows: 7739
+Optical Flow rows: 7739
+CSRNet rows: 7739
+Flow label mismatches: 0
+CSRNet label mismatches: 0
+Duplicate flow frames: 0
+Number of sequences: 11
+
+Label distribution:
+  NORMAL: 5983 (77.31%)
+  RISK: 1756 (22.69%)
+
+Transition analysis completed for 11 sequences.
+
+IMPORTANT:
+UMN RISK/abnormal does not automatically mean higher crowd density.
+Motion features must therefore be evaluated alongside CSRNet density/count features.
+This validation does not train or evaluate the final LSTM risk classifier.

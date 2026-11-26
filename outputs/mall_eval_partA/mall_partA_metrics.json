@@ -1,0 +1,14 @@
+{
+    "number_of_images": 2000,
+    "mean_ground_truth_count": 31.1575,
+    "mean_predicted_count": 24.791139444351195,
+    "total_ground_truth_count": 62315.0,
+    "total_predicted_count": 49582.27888870239,
+    "MAE": 6.593906852722168,
+    "MSE": 62.840859530965695,
+    "RMSE": 7.92722268710585,
+    "mean_signed_error": -6.366360555648804,
+    "median_absolute_error": 6.101240158081055,
+    "maximum_absolute_error": 24.299062728881836,
+    "std_signed_error": 4.724560671979603
+}

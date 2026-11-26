@@ -1,0 +1,22 @@
+{
+    "evaluation_type": "diagnostic_test_excluding_sequence_11",
+    "excluded_sequence": 11,
+    "test_sequences_used": [
+        9,
+        10
+    ],
+    "threshold": 0.5,
+    "num_windows": 327,
+    "normal_windows": 273,
+    "risk_windows": 54,
+    "accuracy": 0.908256880733945,
+    "precision": 0.6428571428571429,
+    "recall": 1.0,
+    "f1": 0.782608695652174,
+    "roc_auc": 0.9974901641568308,
+    "pr_auc": 0.9860832091135336,
+    "true_negative": 243,
+    "false_positive": 30,
+    "false_negative": 0,
+    "true_positive": 54
+}

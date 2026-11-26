@@ -1,0 +1,21 @@
+UMN Optical Flow + CSRNet Validation Report
+=======================================================
+CSRNet version: Part A
+Expected frames: 7739
+Labels rows: 7739
+Optical Flow rows: 7739
+CSRNet rows: 7739
+Flow label mismatches: 0
+CSRNet label mismatches: 0
+Duplicate flow frames: 0
+Number of sequences: 11
+
+Label distribution:
+  NORMAL: 5983 (77.31%)
+  RISK: 1756 (22.69%)
+
+Transition analysis completed for 11 sequences.
+
+This validation checks data integrity, motion statistics, transitions and CSRNet/Optical-Flow feature relationships.
+It does NOT train or evaluate the final LSTM.
+CSRNet-A is currently treated as the primary candidate; CSRNet-B is retained for later comparison/ablation.

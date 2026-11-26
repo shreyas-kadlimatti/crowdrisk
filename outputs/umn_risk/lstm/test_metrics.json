@@ -1,0 +1,18 @@
+{
+    "checkpoint": "outputs/umn_risk/lstm/best_lstm_model.pth",
+    "checkpoint_epoch": 10,
+    "validation_risk_f1_used_for_selection": 0.9512195121951219,
+    "test_samples": 525,
+    "normal_windows": 449,
+    "risk_windows": 76,
+    "accuracy": 0.8304761904761905,
+    "precision_risk": 0.46060606060606063,
+    "recall_risk": 1.0,
+    "f1_risk": 0.6307053941908713,
+    "roc_auc": 0.989538154964248,
+    "pr_auc": 0.9459075885022656,
+    "true_negative": 360,
+    "false_positive": 89,
+    "false_negative": 0,
+    "true_positive": 76
+}

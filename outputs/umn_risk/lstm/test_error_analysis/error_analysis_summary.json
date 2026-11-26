@@ -1,0 +1,30 @@
+{
+    "phase": 11,
+    "device": "mps",
+    "checkpoint_epoch": 10,
+    "threshold": 0.5,
+    "test_windows": 525,
+    "test_normal_windows": 449,
+    "test_risk_windows": 76,
+    "confusion_matrix": {
+        "false_positives": 89,
+        "false_negatives": 0,
+        "true_positives": 76,
+        "true_negatives": 360
+    },
+    "false_positive_analysis": {
+        "count": 89,
+        "mean_risk_probability": 0.8960035443305969,
+        "median_risk_probability": 0.9940190315246582,
+        "mean_distance_to_transition": 374.7752808988764,
+        "median_distance_to_transition": 474.0,
+        "transition_relation_counts": {
+            "before_transition": 89
+        }
+    },
+    "false_positives_by_sequence": {
+        "9": 11,
+        "10": 19,
+        "11": 59
+    }
+}

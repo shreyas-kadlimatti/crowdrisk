@@ -1,0 +1,28 @@
+LSTM TEST EVALUATION — SEQUENCE 11 EXCLUDED
+============================================================
+
+IMPORTANT: This is a diagnostic/filtered evaluation.
+It is NOT the official overall test result.
+
+Test sequences used: [9, 10]
+Excluded sequence: 11
+Threshold: 0.5
+Windows: 327
+Normal windows: 273
+Risk windows: 54
+
+Accuracy: 0.9083
+Precision: 0.6429
+Recall: 1.0000
+F1: 0.7826
+ROC-AUC: 0.9975
+PR-AUC: 0.9861
+
+Confusion Matrix:
+[[243  30]
+ [  0  54]]
+
+TN: 243
+FP: 30
+FN: 0
+TP: 54

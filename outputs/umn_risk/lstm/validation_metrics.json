@@ -1,0 +1,47 @@
+{
+    "phase": "10A",
+    "evaluation": "independent_validation",
+    "checkpoint": "/Users/shreyaskadlimatti/Downloads/final-project/outputs/umn_risk/lstm/best_lstm_model.pth",
+    "checkpoint_epoch": 10,
+    "threshold": 0.5,
+    "total_windows": 424,
+    "normal_windows": 343,
+    "risk_windows": 81,
+    "accuracy": 0.9811320754716981,
+    "precision": 0.9397590361445783,
+    "recall": 0.9629629629629629,
+    "f1_score": 0.9512195121951219,
+    "confusion_matrix": {
+        "TN": 338,
+        "FP": 5,
+        "FN": 3,
+        "TP": 78
+    },
+    "classification_report": {
+        "NORMAL": {
+            "precision": 0.9912023460410557,
+            "recall": 0.9854227405247813,
+            "f1-score": 0.9883040935672515,
+            "support": 343.0
+        },
+        "RISK": {
+            "precision": 0.9397590361445783,
+            "recall": 0.9629629629629629,
+            "f1-score": 0.9512195121951219,
+            "support": 81.0
+        },
+        "accuracy": 0.9811320754716981,
+        "macro avg": {
+            "precision": 0.9654806910928171,
+            "recall": 0.974192851743872,
+            "f1-score": 0.9697618028811867,
+            "support": 424.0
+        },
+        "weighted avg": {
+            "precision": 0.9813747325938513,
+            "recall": 0.9811320754716981,
+            "f1-score": 0.9812195391070098,
+            "support": 424.0
+        }
+    }
+}

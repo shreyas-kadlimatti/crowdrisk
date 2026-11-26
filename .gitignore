@@ -1,0 +1,23 @@
+# Local Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+
+# Local data and large trained weights
+datasets/
+checkpoints/
+
+# Development prompt, not project documentation
+prompt.txt
+
+# Generated binary artifacts and visualizations
+outputs/**/*.jpg
+outputs/**/*.png
+outputs/**/*.npy
+outputs/**/*.pkl
+outputs/**/*.pth
+outputs/**/*.mat
