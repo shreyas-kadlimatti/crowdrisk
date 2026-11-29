@@ -7,3 +7,4 @@ opencv-python==5.0.0.93
 matplotlib==3.11.2
 pandas
 scikit-learn
+scikit-image
